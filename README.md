@@ -11,17 +11,17 @@
 
 ## データサマリ
 
-- データ更新日: 2026-12-06
-- 現所在確認日: 2026-12-06
-- 座標照合日: 2026-12-06
-- URL確認日: 2026-12-06
+- データ更新日: 2026-12-07
+- 現所在確認日: 2026-12-07
+- 座標照合日: 2026-12-07
+- URL確認日: 2026-12-07
 - 掲載件数: 1290件
 - 日本関連: 135件
 - 大規模（scale: large）: 263件
 - 製造業関連: 137件
 - 企業以外（VC/CVC・支援機関・大学など）: 30件
-- 位置精度: 番地単位 545件／都市中心の概略位置 745件
-- 現在のベイエリア所在を確認済み: 871件
+- 位置精度: 番地単位 546件／都市中心の概略位置 744件
+- 現在のベイエリア所在を確認済み: 869件
 - 対象カウンティ: 全9カウンティ（Alameda County・Contra Costa County・Marin County・Napa County・San Francisco County・San Mateo County・Santa Clara County・Solano County・Sonoma County）
 
 ## 初回コンタクトの目安
@@ -763,19 +763,19 @@ npm run audit -- --all --city-only --city "San Francisco" # 都市を絞って�
 |  | [Joyent](https://www.joyent.com) | 企業 | グロース | Mountain View／Santa Clara County | technology | 番地単位 | 確認済み（2026-12-06） | 住所・座標一致（2026-12-06） | 確認済み（2026-12-06） | 2026-12-06 |
 |  | [Juicebox](https://juicebox.ai/) | 企業 | グロース | San Francisco／San Francisco County | b2b, recruiting-and-talent, generative-ai, recruiting, hr-tech, ai, software | 番地単位 | 確認済み（2026-12-05） | 住所・座標一致（2026-12-05） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Julius](https://julius.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, artificial-intelligence, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 未確認（—） | 2026-12-05 |
-|  | [Jumpshot](https://www.jumpshot.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 要確認（2026-10-01） | 2026-11-26 |
-|  | [June Oven](https://juneoven.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Jumpshot](https://www.jumpshot.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 要確認（2026-10-01） | 2026-12-07 |
+|  | [June Oven](https://juneoven.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 要確認（2026-11-26） | 2026-12-07 |
 |  | [Juniper Networks](https://www.juniper.net/) | 企業 | 大規模 | Sunnyvale／Santa Clara County | networking, telecommunications | 番地単位 | 確認済み（2026-10-27） | 住所・座標一致（2026-12-06） | 要確認（2026-10-27） | 2026-10-27 |
 |  | [Just Appraised](https://www.justappraised.com) | 企業 | グロース | San Francisco／San Francisco County | government, saas, govtech | 番地単位 | 確認済み（2026-12-05） | 住所・座標一致（2026-12-05） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [JustAI](https://getjust.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, marketing, reinforcement-learning, workflow-automation, personalization, ai, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Kastle](https://kastle.ai/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Keeper](https://keepertax.com) | 企業 | スタートアップ | San Francisco／San Francisco County | fintech, consumer-finance, consumer, services | 番地単位 | 確認済み（2026-12-05） | 住所・座標一致（2026-12-05） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Kentik](https://www.kentik.com) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Kentik](https://www.kentik.com) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [KERNEL](https://www.kernel.sh) | 企業 | グロース | San Francisco／San Francisco County | b2b, infrastructure, artificial-intelligence, developer-tools, cloud-computing, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Khosla Ventures](https://www.khoslaventures.com/) | VC・CVC | 該当なし | Menlo Park／San Mateo County | venture-capital, technology | 番地単位 | 確認済み（2026-11-29） | 住所・座標一致（2026-11-29） | 確認済み（2026-11-29） | 2026-11-29 |
 |  | [Kinter](https://kinter.ai) | 企業 | グロース | San Francisco／San Francisco County | b2b, finance-and-accounting, saas, finance, ai, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Kissmetrics](https://www.kissmetrics.com/home/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 要確認（2026-10-02） | 2026-11-26 |
-|  | [KittyHawk](https://kittyhawk.io/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 都市中心（概略） | 要確認（2026-11-26） | 未照合（—） | 要確認（2026-10-01） | 2026-11-26 |
+|  | [Kissmetrics](https://www.kissmetrics.com/home/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 要確認（2026-10-02） | 2026-12-07 |
+|  | [KittyHawk](https://kittyhawk.io/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 都市中心（概略） | 要確認（2026-12-07） | 未照合（—） | 要確認（2026-10-01） | 2026-12-07 |
 |  | [Kivo Health](https://kivohealth.com) | 企業 | グロース | San Francisco／San Francisco County | healthcare, healthcare-services, consumer-health-services, telehealth, digital-health | 都市中心（概略） | 要確認（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [KLA](https://www.kla.com/) | 企業 | 大規模 | Milpitas／Santa Clara County | semiconductors, manufacturing, equipment | 番地単位 | 要確認（2026-11-29） | 住所・座標一致（2026-11-29） | 確認済み（2026-11-29） | 2026-11-29 |
 |  | [Koala](https://www.teachwithkoala.com) | 企業 | スタートアップ | San Francisco／San Francisco County | education, marketplace, gaming, metaverse | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
@@ -787,64 +787,64 @@ npm run audit -- --all --city-only --city "San Francisco" # 都市を絞って�
 |  | [Laminar](https://laminar.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, enterprise-software, ai, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Lance](https://www.lance.live) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, software | 番地単位 | 確認済み（2026-12-05） | 住所・座標一致（2026-12-05） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [LanceDB](https://lancedb.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, infrastructure, aiops, machine-learning, open-source, data-engineering, software | 番地単位 | 確認済み（2026-12-05） | 住所・座標一致（2026-12-05） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Landor](https://landor.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Landor](https://landor.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Lanesurf](https://www.lanesurf.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, artificial-intelligence, logistics, supply-chain, ai, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Lapel](https://lapel.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, artificial-intelligence, customer-success, sales, customer-support, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Latent](https://latenthealth.com) | 企業 | グロース | San Francisco／San Francisco County | healthcare, healthcare-it, artificial-intelligence, b2b, insurance, enterprise, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Lattice](https://lattice.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 確認済み（2026-11-30） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Lattice](https://lattice.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 確認済み（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Lawrence Berkeley National Laboratory](https://www.lbl.gov/) | 大学・研究機関 | 該当なし | Berkeley／Alameda County | research, energy | 番地単位 | 確認済み（2026-11-14） | 住所・座標一致（2026-11-29） | 要確認（2026-10-16） | 2026-11-14 |
 |  | [Lawrence Livermore National Laboratory](https://www.llnl.gov/) | 大学・研究機関 | 該当なし | Livermore／Alameda County | research, science, energy, defense | 番地単位 | 確認済み（2026-11-29） | 住所・座標一致（2026-11-29） | 確認済み（2026-11-29） | 2026-11-29 |
-|  | [Layer](https://layer.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Layer](https://layer.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Layerup](https://www.uselayerup.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, generative-ai, enterprise, ai, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Leadbay](https://leadbay.ai/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, sales, ai, software | 番地単位 | 要確認（2026-12-05） | 住所・座標一致（2026-12-05） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [LeadGenius](http://leadgenius.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, sales, marketing, ai, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Leadspace](https://www.leadspace.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
-|  | [Leanplum](https://www.leanplum.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
-|  | [Leap Motion](https://www.leapmotion.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 要確認（2026-11-26） | 要確認（2026-10-02） | 2026-11-26 |
+|  | [Leadspace](https://www.leadspace.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Leanplum](https://www.leanplum.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Leap Motion](https://www.leapmotion.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 要確認（2026-12-07） | 要確認（2026-10-02） | 2026-12-07 |
 |  | [Leaping AI](https://www.leapingai.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, artificial-intelligence, conversational-ai, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Legalist](https://www.legalist.com) | 企業 | グロース | San Francisco／San Francisco County | fintech, credit-and-lending, legaltech | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Legion Health](https://legionhealth.com) | 企業 | スタートアップ | San Francisco／San Francisco County | healthcare, consumer-health-and-wellness, consumer-health-services, telehealth, mental-health, ai | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [LemonBox](http://www.lemonbox.com/) | 企業 | グロース | San Francisco／San Francisco County | healthcare, consumer-health-and-wellness, generative-ai, health-tech, health-and-wellness, ai, china | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [LemonSlice](https://www.lemonslice.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, consumer, video, ai, software, services | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [LendingHome](https://www.lendinghome.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [LendingHome](https://www.lendinghome.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Lendtable](http://lendtable.com) | 企業 | グロース | San Francisco／San Francisco County | fintech, credit-and-lending | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 未確認（—） | 2026-12-05 |
 |  | [Letterdrop](https://letterdrop.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, sales, generative-ai, marketing, software | 都市中心（概略） | 要確認（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Lever](https://www.lever.co/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Lever](https://www.lever.co/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Levro](https://www.levro.com) | 企業 | スタートアップ | San Francisco／San Francisco County | fintech, banking-and-exchange, payments, finance, b2b, international, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Lexi](https://getlexi.io/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, legal, saas, legaltech, ai, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Liftopia](https://about.liftopia.com/index.html) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 要確認（2026-10-02） | 2026-11-26 |
-|  | [Lightbend](http://www.lightbend.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 要確認（2026-10-02） | 2026-11-26 |
+|  | [Liftopia](https://about.liftopia.com/index.html) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 要確認（2026-10-02） | 2026-12-07 |
+|  | [Lightbend](http://www.lightbend.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 要確認（2026-10-02） | 2026-12-07 |
 |  | [Linewise](https://linewise.io/) | 企業 | グロース | San Francisco／San Francisco County | industrials, manufacturing-and-robotics, robotics, manufacturing, data-engineering, ai, industrial | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Lingo.dev](https://lingo.dev) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, international, infrastructure, ai, software | 都市中心（概略） | 確認済み（2026-12-04） | 未照合（—） | 確認済み（2026-12-04） | 2026-12-04 |
 |  | [LinkedIn](https://www.linkedin.com/) | 企業 | 大規模 | Sunnyvale／Santa Clara County | social-media, enterprise-software, recruiting | 番地単位 | 要確認（2026-11-29） | 住所・座標一致（2026-11-29） | 要確認（2026-11-08） | 2026-11-29 |
-|  | [Linqia](http://www.linqia.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Linqia](http://www.linqia.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [LiteLLM](https://www.litellm.ai/) | 企業 | グロース | San Francisco／San Francisco County | b2b, aiops, artificial-intelligence, developer-tools, generative-ai, open-source, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Literably](https://literably.com) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 要確認（2026-10-02） | 2026-11-26 |
-|  | [Lithium Technologies](https://www.lithium.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Literably](https://literably.com) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 要確認（2026-10-02） | 2026-12-07 |
+|  | [Lithium Technologies](https://www.lithium.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Lively, Inc.](https://livelyme.com) | 企業 | 大規模 | San Francisco／San Francisco County | healthcare, healthcare-it, fintech, health-tech, hr-tech | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Living Carbon](https://www.livingcarbon.com) | 企業 | グロース | San Francisco／San Francisco County | industrials, climate, synthetic-biology, biotech, agriculture, industrial | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Lob](https://lob.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Lob](https://lob.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Locale](https://www.shoplocale.com) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, food-and-beverage, grocery, marketplace, delivery, food, services | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Lockheed Martin Space](https://www.lockheedmartin.com/en-us/who-we-are/business-areas/space.html) | 企業 | 大規模 | Sunnyvale／Santa Clara County | aerospace, defense, space, manufacturing | 番地単位 | 要確認（2026-11-29） | 要確認（2026-11-29） | 確認済み（2026-11-29） | 2026-11-29 |
-|  | [Logikcull](http://logikcull.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Logikcull](http://logikcull.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Lollipuff](http://lollipuff.com) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, apparel-and-cosmetics, marketplace, e-commerce, fashion, services | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Long Term Stock Exchange](http://ltse.com) | 企業 | グロース | San Francisco／San Francisco County | fintech, banking-and-exchange, b2b, software | 都市中心（概略） | 要確認（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Looker](https://looker.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Looker](https://looker.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [loopfour](https://www.loopfour.com) | 企業 | グロース | San Francisco／San Francisco County | fintech, ai-enhanced-learning, workflow-automation, automation, operations, ai-assistant | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Luel](https://luel.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, infrastructure, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Luminai](https://www.luminai.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, engineering-product-and-design, saas, enterprise, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Luminal](https://luminal.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, infrastructure, aiops, developer-tools, cloud-computing, ai, software | 都市中心（概略） | 確認済み（2026-12-04） | 未照合（—） | 確認済み（2026-12-04） | 2026-12-04 |
-|  | [Lyft](https://www.lyft.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Lyft](https://www.lyft.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Lygos](http://www.lygos.com) | 企業 | グロース | San Francisco／San Francisco County | healthcare, industrial-bio, synthetic-biology, climate, biotechnology | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 未確認（—） | 2026-12-05 |
 |  | [Mach9](https://www.mach9.ai/) | 企業 | グロース | San Francisco／San Francisco County | b2b, engineering-product-and-design, machine-learning, computer-vision, design-tools, infrastructure, ai, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Macy's](https://www.macys.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 要確認（2026-10-02） | 2026-11-26 |
+|  | [Macy's](https://www.macys.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 要確認（2026-10-02） | 2026-12-07 |
 |  | [Magic Patterns](https://www.magicpatterns.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 要確認（2026-11-09） | 2026-12-05 |
 |  | [Magnetic](https://www.magnetictax.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, productivity, software | 番地単位 | 確認済み（2026-12-05） | 住所・座標一致（2026-12-05） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Mailgun](https://www.mailgun.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Mailgun](https://www.mailgun.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Malama Health](https://www.heymalama.co) | 企業 | グロース | San Francisco／San Francisco County | healthcare, health-tech, digital-health, femtech | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Manara](http://www.manara.tech) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, recruiting-and-talent, education, edtech, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Manicule](https://manicule.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, marketing, software | 都市中心（概略） | 確認済み（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
-|  | [Mapbox](http://www.mapbox.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Mapbox](http://www.mapbox.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Marin Economic Forum](https://marineconomicforum.org/) | 支援機関 | 該当なし | San Rafael／Marin County | economic-development, networking | 都市中心（概略） | 要確認（2026-12-06） | 未照合（—） | 確認済み（2026-12-06） | 2026-12-06 |
 |  | [Marr Labs](https://www.marrlabs.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, ai, conversational-ai, ai-assistant, software | 都市中心（概略） | 要確認（2026-12-05） | 未照合（—） | 確認済み（2026-12-05） | 2026-12-05 |
 |  | [Marvell Technology](https://www.marvell.com/) | 企業 | 大規模 | Santa Clara／Santa Clara County | semiconductors, data-infrastructure, networking | 番地単位 | 要確認（2026-12-06） | 要確認（2026-12-06） | 確認済み（2026-12-06） | 2026-12-06 |
@@ -984,79 +984,79 @@ npm run audit -- --all --city-only --city "San Francisco" # 都市を絞って�
 |  | [Parsable](https://www.parsable.com) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
 |  | [Party](https://party.build) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, developer-tools, productivity, collaboration, ai, software | 都市中心（概略） | 確認済み（2026-12-06） | 未照合（—） | 確認済み（2026-12-06） | 2026-12-06 |
 |  | [Patagonia](http://www.patagonia.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
-|  | [PatternFast (prior: Tailornova/Couturme)](http://patternfast.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, engineering-product-and-design, artificial-intelligence, apparel, fashion, ai, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pave](https://pave.com) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, recruiting-and-talent, fintech, hr-tech, software | 番地単位 | 確認済み（2026-11-30） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pax](https://paxai.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, supply-chain-and-logistics, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 未確認（—） | 2026-11-30 |
+|  | [PatternFast (prior: Tailornova/Couturme)](http://patternfast.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, engineering-product-and-design, artificial-intelligence, apparel, fashion, ai, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pave](https://pave.com) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, recruiting-and-talent, fintech, hr-tech, software | 番地単位 | 確認済み（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pax](https://paxai.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, supply-chain-and-logistics, software | 番地単位 | 確認済み（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [PayPal](https://www.paypal.com/) | 企業 | 大規模 | San Jose／Santa Clara County | fintech, payments | 番地単位 | 要確認（2026-11-02） | 住所・座標一致（2026-11-29） | 要確認（2026-11-02） | 2026-11-02 |
-|  | [People.ai](https://people.ai) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, sales, artificial-intelligence, saas, enterprise, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [People.ai](https://people.ai) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, sales, artificial-intelligence, saas, enterprise, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Periscope Data](https://www.periscopedata.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
-|  | [Perit.AI](https://www.perit.ai/) | 企業 | グロース | San Francisco／San Francisco County | b2b, data-labeling, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Perit.AI](https://www.perit.ai/) | 企業 | グロース | San Francisco／San Francisco County | b2b, data-labeling, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Pesto](https://www.getpesto.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | fintech, credit-and-lending | 都市中心（概略） | 確認済み（2026-12-06） | 未照合（—） | 未確認（—） | 2026-12-06 |
-|  | [Petcube](http://petcube.com) | 企業 | グロース | San Francisco／San Francisco County | consumer, consumer-electronics, hardware, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pharos](https://pharos.health/) | 企業 | スタートアップ | San Francisco／San Francisco County | healthcare, healthcare-it, ai | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pibit.ai](https://pibit.ai) | 企業 | 大規模 | South San Francisco／San Mateo County | fintech, insurance, artificial-intelligence, generative-ai, b2b, software | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
-|  | [Pickle](https://www.pickle.com) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, consumer-electronics, artificial-intelligence, hardware, augmented-reality, services | 都市中心（概略） | 確認済み（2026-11-26） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-26 |
-|  | [PicnicAI](https://picnic.ai) | 企業 | 大規模 | San Francisco／San Francisco County | healthcare, machine-learning, health-tech, digital-health, nlp | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pierre](https://pierre.co) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, ai-enhanced-learning, developer-tools, productivity, collaboration, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pine Park Health](http://pineparkhealth.com) | 企業 | グロース | Berkeley／Alameda County | healthcare, healthcare-services | 番地単位 | 確認済み（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Petcube](http://petcube.com) | 企業 | グロース | San Francisco／San Francisco County | consumer, consumer-electronics, hardware, services | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pharos](https://pharos.health/) | 企業 | スタートアップ | San Francisco／San Francisco County | healthcare, healthcare-it, ai | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pibit.ai](https://pibit.ai) | 企業 | 大規模 | South San Francisco／San Mateo County | fintech, insurance, artificial-intelligence, generative-ai, b2b, software | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pickle](https://www.pickle.com) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, consumer-electronics, artificial-intelligence, hardware, augmented-reality, services | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [PicnicAI](https://picnic.ai) | 企業 | 大規模 | San Francisco／San Francisco County | healthcare, machine-learning, health-tech, digital-health, nlp | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pierre](https://pierre.co) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, ai-enhanced-learning, developer-tools, productivity, collaboration, software | 都市中心（概略） | 要確認（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pine Park Health](http://pineparkhealth.com) | 企業 | グロース | Berkeley／Alameda County | healthcare, healthcare-services | 番地単位 | 確認済み（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Pinterest](https://www.pinterest.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
-|  | [Pipeshift](https://pipeshift.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, infrastructure, aiops, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Pipeshift](https://pipeshift.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, infrastructure, aiops, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Pique Tea](https://www.piquetea.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
 |  | [Piris Labs](https://pirislabs.io/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, infrastructure, hard-tech, hardware, ai, software | 都市中心（概略） | 確認済み（2026-12-06） | 未照合（—） | 確認済み（2026-12-06） | 2026-12-06 |
 |  | [Pivot Robotics](https://pivotrobotics.com) | 企業 | スタートアップ | San Francisco／San Francisco County | industrials, manufacturing-and-robotics, robotics, ai, industrial | 都市中心（概略） | 確認済み（2026-12-06） | 未照合（—） | 確認済み（2026-12-06） | 2026-12-06 |
 |  | [Plaid](https://plaid.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 確認済み（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
-|  | [Plane](https://plane.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, human-resources, fintech, saas, compliance, hr-tech, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Plane](https://plane.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, human-resources, fintech, saas, compliance, hr-tech, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Planet](https://www.planet.com) | 企業 | スタートアップ | San Francisco／San Francisco County | technology, space, satellites, imaging, data | 番地単位 | 確認済み（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
 |  | [PlanGrid](https://www.plangrid.com) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
-|  | [Platzi](https://platzi.com) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, productivity, ai-enhanced-learning, education, elearning, sales-enablement, hr-tech, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Ploy](https://ploy.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pocket](https://heypocket.com/now) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Poll Everywhere](https://www.polleverywhere.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, analytics, saas, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Polymath Robotics](http://www.polymathrobotics.com) | 企業 | グロース | San Francisco／San Francisco County | industrials, manufacturing-and-robotics, hard-tech, machine-learning, robotics, unmanned-vehicle, ai, industrial | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Platzi](https://platzi.com) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, productivity, ai-enhanced-learning, education, elearning, sales-enablement, hr-tech, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Ploy](https://ploy.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pocket](https://heypocket.com/now) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, services | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Poll Everywhere](https://www.polleverywhere.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, analytics, saas, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Polymath Robotics](http://www.polymathrobotics.com) | 企業 | グロース | San Francisco／San Francisco County | industrials, manufacturing-and-robotics, hard-tech, machine-learning, robotics, unmanned-vehicle, ai, industrial | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Polytomic](https://www.polytomic.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, analytics, saas, data-engineering, software | 都市中心（概略） | 確認済み（2026-12-04） | 未照合（—） | 確認済み（2026-12-04） | 2026-12-04 |
-|  | [Posh](https://www.poshenergy.com) | 企業 | スタートアップ | San Francisco／San Francisco County | industrials, climate, energy-storage, industrial | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [PostHog](https://www.posthog.com) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, analytics, developer-tools, open-source, software | 番地単位 | 確認済み（2026-11-30） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Posh](https://www.poshenergy.com) | 企業 | スタートアップ | San Francisco／San Francisco County | industrials, climate, energy-storage, industrial | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [PostHog](https://www.posthog.com) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, analytics, developer-tools, open-source, software | 番地単位 | 確認済み（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Potion](https://www.potion.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, generative-ai, hard-tech, ai, software | 都市中心（概略） | 確認済み（2026-12-04） | 未照合（—） | 確認済み（2026-12-04） | 2026-12-04 |
 |  | [Practice Fusion](https://www.practicefusion.com) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
 |  | [Pramp](https://www.pramp.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 都市中心（概略） | 要確認（2026-11-27） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-27 |
 |  | [Precious](https://preciousapp.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, social, ai, services | 都市中心（概略） | 確認済み（2026-12-04） | 未照合（—） | 確認済み（2026-12-04） | 2026-12-04 |
-|  | [Prelim](https://prelim.com/) | 企業 | グロース | San Francisco／San Francisco County | fintech, banking-as-a-service | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Prelim](https://prelim.com/) | 企業 | グロース | San Francisco／San Francisco County | fintech, banking-as-a-service | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Prezi](https://prezi.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
-|  | [Probably Genetic](https://www.probablygenetic.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | healthcare, diagnostics, health-tech, biotech, genomics, ai | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Proception Inc](https://proception.ai/) | 企業 | スタートアップ | San Francisco／San Francisco County | industrials, manufacturing-and-robotics, artificial-intelligence, robotics, industrial | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Prodigal](https://prodigaltech.com/) | 企業 | グロース | Mountain View／Santa Clara County | fintech, credit-and-lending, saas, consumer-finance, ai | 番地単位 | 要確認（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Probably Genetic](https://www.probablygenetic.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | healthcare, diagnostics, health-tech, biotech, genomics, ai | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Proception Inc](https://proception.ai/) | 企業 | スタートアップ | San Francisco／San Francisco County | industrials, manufacturing-and-robotics, artificial-intelligence, robotics, industrial | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Prodigal](https://prodigaltech.com/) | 企業 | グロース | Mountain View／Santa Clara County | fintech, credit-and-lending, saas, consumer-finance, ai | 番地単位 | 要確認（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Product School](https://www.productschool.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
 |  | [ProjectX](https://www.projectx.cloud/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, infrastructure, software | 都市中心（概略） | 確認済み（2026-12-01） | 未照合（—） | 確認済み（2026-12-01） | 2026-12-01 |
-|  | [Promise](http://promise-pay.com) | 企業 | グロース | San Francisco／San Francisco County | government, artificial-intelligence, fintech, govtech, payments | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Promise](http://promise-pay.com) | 企業 | グロース | San Francisco／San Francisco County | government, artificial-intelligence, fintech, govtech, payments | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Prosperworks](https://www.prosperworks.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 要確認（2026-10-02） | 2026-11-27 |
-|  | [Protocol Labs](https://protocol.ai/) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, infrastructure, crypto-web3, open-source, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Proven Group](https://www.provenskincare.com) | 企業 | グロース | San Francisco／San Francisco County | consumer, artificial-intelligence, machine-learning, e-commerce, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pulley](https://pulley.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, finance-and-accounting, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pulse](https://www.runpulse.com/) | 企業 | グロース | San Francisco／San Francisco County | b2b, infrastructure, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Pump.co](https://www.pump.co/) | 企業 | グロース | San Francisco／San Francisco County | fintech, artificial-intelligence, finops, saas, b2b, software | 番地単位 | 確認済み（2026-11-30） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Protocol Labs](https://protocol.ai/) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, infrastructure, crypto-web3, open-source, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Proven Group](https://www.provenskincare.com) | 企業 | グロース | San Francisco／San Francisco County | consumer, artificial-intelligence, machine-learning, e-commerce, services | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pulley](https://pulley.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, finance-and-accounting, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pulse](https://www.runpulse.com/) | 企業 | グロース | San Francisco／San Francisco County | b2b, infrastructure, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Pump.co](https://www.pump.co/) | 企業 | グロース | San Francisco／San Francisco County | fintech, artificial-intelligence, finops, saas, b2b, software | 番地単位 | 確認済み（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Pyka](https://www.flypyka.com/) | 企業 | スタートアップ | Alameda／Alameda County | drones, aerospace, robotics, defense, manufacturing | 番地単位 | 確認済み（2026-11-29） | 要確認（2026-11-29） | 確認済み（2026-11-29） | 2026-11-29 |
-|  | [Pylon](https://usepylon.com/?utm_source=bookface&utm_medium=referral&utm_campaign=pylon-profile) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, operations, artificial-intelligence, customer-success, customer-support, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Pylon](https://usepylon.com/?utm_source=bookface&utm_medium=referral&utm_campaign=pylon-profile) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, operations, artificial-intelligence, customer-success, customer-support, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Qadium](https://qadium.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 要確認（2026-10-02） | 2026-11-27 |
-|  | [QualGent](https://www.qualgent.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, artificial-intelligence, ai, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [QualGent](https://www.qualgent.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, artificial-intelligence, ai, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Quantcast](https://www.quantcast.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 確認済み（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
-|  | [Quantstamp](https://quantstamp.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, security, crypto-web3, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Quartzy](https://www.quartzy.com) | 企業 | 大規模 | San Francisco／San Francisco County | healthcare, healthcare-it, saas, b2b, e-commerce, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Quantstamp](https://quantstamp.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, security, crypto-web3, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Quartzy](https://www.quartzy.com) | 企業 | 大規模 | San Francisco／San Francisco County | healthcare, healthcare-it, saas, b2b, e-commerce, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Quid Inc](https://quid.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-27） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-27 |
 |  | [Quo (fka OpenPhone)](https://www.quo.com) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, operations, saas, software | 都市中心（概略） | 確認済み（2026-12-06） | 未照合（—） | 確認済み（2026-12-06） | 2026-12-06 |
-|  | [Qventus](http://qventus.com) | 企業 | 大規模 | San Francisco／San Francisco County | healthcare, healthcare-it, artificial-intelligence, saas, digital-health | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Qvin](https://qvin.com/) | 企業 | グロース | Menlo Park／San Mateo County | healthcare, consumer-health-and-wellness, ai-powered-drug-discovery, consumer-health-services, telemedicine | 番地単位 | 確認済み（2026-11-26） | 住所・座標一致（2026-11-26） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Qventus](http://qventus.com) | 企業 | 大規模 | San Francisco／San Francisco County | healthcare, healthcare-it, artificial-intelligence, saas, digital-health | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Qvin](https://qvin.com/) | 企業 | グロース | Menlo Park／San Mateo County | healthcare, consumer-health-and-wellness, ai-powered-drug-discovery, consumer-health-services, telemedicine | 番地単位 | 確認済み（2026-12-07） | 住所・座標一致（2026-12-07） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Radius](https://radius.com) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 確認済み（2026-11-28） | 2026-11-28 |
-|  | [Raindrop](https://www.raindrop.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, monitoring, ai, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Rainforest](https://www.rainforestqa.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, engineering-product-and-design, developer-tools, saas, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Raindrop](https://www.raindrop.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, monitoring, ai, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Rainforest](https://www.rainforestqa.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, engineering-product-and-design, developer-tools, saas, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [RaiseMe](https://www.raise.me) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 確認済み（2026-11-28） | 2026-11-28 |
 |  | [RamAIn](https://ramain.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, robotic-process-automation, automation, ai, software | 番地単位 | 確認済み（2026-12-04） | 住所・座標一致（2026-12-04） | 確認済み（2026-12-04） | 2026-12-04 |
-|  | [Ramen VR](https://ramenvr.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, gaming, artificial-intelligence, virtual-reality, social, ar, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Ramen VR](https://ramenvr.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, gaming, artificial-intelligence, virtual-reality, social, ar, services | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [RazorFrog](https://razorfrog.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 確認済み（2026-11-01） | 住所・座標一致（2026-11-28） | 要確認（2026-11-01） | 2026-11-01 |
-|  | [Reach](https://reachpower.com) | 企業 | グロース | San Francisco／San Francisco County | industrials, energy, climate, industrial | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Reacher](https://reacherapp.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, artificial-intelligence, e-commerce, creator-economy, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
-|  | [Readily](https://readily.ai) | 企業 | グロース | San Francisco／San Francisco County | healthcare, b2b, compliance, regtech, ai, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Reach](https://reachpower.com) | 企業 | グロース | San Francisco／San Francisco County | industrials, energy, climate, industrial | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Reacher](https://reacherapp.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, artificial-intelligence, e-commerce, creator-economy, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
+|  | [Readily](https://readily.ai) | 企業 | グロース | San Francisco／San Francisco County | healthcare, b2b, compliance, regtech, ai, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [ReadMe](http://readme.io/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 確認済み（2026-11-28） | 2026-11-28 |
-|  | [Ready](https://ready.net) | 企業 | グロース | San Francisco／San Francisco County | b2b, fintech, saas, telecommunications, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Ready](https://ready.net) | 企業 | グロース | San Francisco／San Francisco County | b2b, fintech, saas, telecommunications, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [RealRoots](http://www.realroots.com) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, social, services | 都市中心（概略） | 確認済み（2026-12-01） | 未照合（—） | 確認済み（2026-12-01） | 2026-12-01 |
 |  | [Recall.ai](https://www.recall.ai) | 企業 | グロース | San Francisco／San Francisco County | b2b, infrastructure, artificial-intelligence, api, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [Recurrency](http://www.recurrency.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, sales, saas, ai, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
@@ -1092,7 +1092,7 @@ npm run audit -- --all --city-only --city "San Francisco" # 都市を絞って�
 |  | [Rithm School](https://www.rithmschool.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 要確認（2026-09-29） | 2026-11-28 |
 |  | [Rivet](https://rivet.dev) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, infrastructure, open-source, ai, software | 番地単位 | 確認済み（2026-12-01） | 住所・座標一致（2026-12-01） | 確認済み（2026-12-01） | 2026-12-01 |
 |  | [Roboflow](https://roboflow.com) | 企業 | 大規模 | San Francisco／San Francisco County | b2b, engineering-product-and-design, developer-tools, machine-learning, computer-vision, enterprise, ai, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
-|  | [ROE](https://getroe.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, infrastructure, fintech, generative-ai, compliance, regtech, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [ROE](https://getroe.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, infrastructure, fintech, generative-ai, compliance, regtech, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Roofr](https://roofr.com/) | 企業 | グロース | San Francisco／San Francisco County | consumer, home-and-personal, saas, construction, proptech, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [Rootly](https://rootly.com) | 企業 | グロース | San Francisco／San Francisco County | b2b, infrastructure, aiops, developer-tools, saas, security, software | 番地単位 | 確認済み（2026-11-30） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [Rosebud AI](http://rosebud.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, developer-tools, generative-ai, machine-learning, gaming, ai, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
@@ -1101,7 +1101,7 @@ npm run audit -- --all --city-only --city "San Francisco" # 都市を絞って�
 |  | [Rubbrband](https://rubbrband.com) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, content, artificial-intelligence, video, advertising, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [Runtime](https://www.runtm.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, software | 都市中心（概略） | 確認済み（2026-12-01） | 未照合（—） | 確認済み（2026-12-01） | 2026-12-01 |
 |  | [Runway Incubator](http://www.runway.is/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 要確認（2026-09-29） | 2026-11-28 |
-|  | [SafeBeat](https://safebeat.com) | 企業 | スタートアップ | San Francisco／San Francisco County | healthcare, medical-devices, ai-enhanced-learning, digital-health, therapeutics | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [SafeBeat](https://safebeat.com) | 企業 | スタートアップ | San Francisco／San Francisco County | healthcare, medical-devices, ai-enhanced-learning, digital-health, therapeutics | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [SafetyKit](https://www.safetykit.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, fintech, compliance, trust-and-safety, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [SafetyWing](http://www.safetywing.com) | 企業 | 大規模 | San Francisco／San Francisco County | fintech, insurance, consumer-health-services, remote-work | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [Saildrone](https://www.saildrone.com/) | 企業 | グロース | Alameda／Alameda County | drones, robotics, defense, science, manufacturing | 番地単位 | 確認済み（2026-08-24） | 要確認（2026-11-29） | 確認済み（2026-11-29） | 2026-08-24 |
@@ -1137,7 +1137,7 @@ npm run audit -- --all --city-only --city "San Francisco" # 都市を絞って�
 |  | [Shape (ShapeScale)](https://shapescale.com) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, consumer-electronics, hardware, computer-vision, consumer-health-services, services | 都市中心（概略） | 確認済み（2026-12-01） | 未照合（—） | 確認済み（2026-12-01） | 2026-12-01 |
 |  | [Shef](https://www.shef.com) | 企業 | グロース | San Francisco／San Francisco County | consumer, food-and-beverage, marketplace, food, food-tech, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 要確認（2026-10-26） | 2026-11-30 |
 |  | [Shepherd](https://shepherdinsurance.com) | 企業 | グロース | San Francisco／San Francisco County | fintech, insurance, construction, energy | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
-|  | [Shimmer](https://shimmer.care) | 企業 | スタートアップ | San Francisco／San Francisco County | healthcare, consumer-health-and-wellness, mental-health-tech, community | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Shimmer](https://shimmer.care) | 企業 | スタートアップ | San Francisco／San Francisco County | healthcare, consumer-health-and-wellness, mental-health-tech, community | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Shogun](http://www.shoguninc.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 要確認（2026-09-29） | 2026-11-28 |
 |  | [Shogun](https://getshogun.com/) | 企業 | グロース | San Francisco／San Francisco County | b2b, engineering-product-and-design, saas, e-commerce, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [Shopify](https://www.shopify.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 確認済み（2026-11-28） | 2026-11-28 |
@@ -1152,7 +1152,7 @@ npm run audit -- --all --city-only --city "San Francisco" # 都市を絞って�
 |  | [Silimate](https://www.silimate.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, developer-tools, enterprise-software, semiconductors, ai, software | 都市中心（概略） | 確認済み（2026-12-06） | 未照合（—） | 確認済み（2026-12-06） | 2026-12-06 |
 |  | [SilkChart](https://www.silkchart.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, sales, saas, sales-enablement, ai, software | 都市中心（概略） | 確認済み（2026-12-06） | 未照合（—） | 確認済み（2026-12-06） | 2026-12-06 |
 |  | [Sim](https://sim.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, artificial-intelligence, software | 番地単位 | 確認済み（2026-11-30） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-30 |
-|  | [Simple AI](https://www.usesimple.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, sales, artificial-intelligence, call-center, operations, ai, software | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [Simple AI](https://www.usesimple.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, sales, artificial-intelligence, call-center, operations, ai, software | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [SimplyInsured](http://simplyinsured.com) | 企業 | グロース | San Francisco／San Francisco County | healthcare, healthcare-services, health-insurance | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [SINAI](http://www.sinai.com) | 企業 | グロース | San Francisco／San Francisco County | industrials, energy, carbon-capture-and-removal, saas, climate, industrial | 番地単位 | 確認済み（2026-11-30） | 住所・座標一致（2026-11-27） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [Sindeo](https://www.sindeo.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 要確認（2026-09-29） | 2026-11-28 |
@@ -1187,11 +1187,11 @@ npm run audit -- --all --city-only --city "San Francisco" # 都市を絞って�
 |  | [Specific Labs](https://withspecific.com) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, generative-ai, reinforcement-learning, ai, software | 都市中心（概略） | 確認済み（2026-12-01） | 未照合（—） | 確認済み（2026-12-01） | 2026-12-01 |
 |  | [Spellbrush](https://spellbrush.com) | 企業 | グロース | San Francisco／San Francisco County | consumer, gaming, artificial-intelligence, deep-learning, generative-ai, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-27） | 2026-11-30 |
 |  | [Sphere](https://www.getsphere.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, finance, ai, software | 都市中心（概略） | 確認済み（2026-12-01） | 未照合（—） | 確認済み（2026-12-01） | 2026-12-01 |
-|  | [Spherecast](https://www.spherecast.ai/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, supply-chain-and-logistics, software | 都市中心（概略） | 確認済み（2026-11-26） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-26 |
+|  | [Spherecast](https://www.spherecast.ai/) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, supply-chain-and-logistics, software | 都市中心（概略） | 要確認（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Sphinx](https://sphinxhq.com/) | 企業 | スタートアップ | San Francisco／San Francisco County | fintech | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-28） | 2026-11-30 |
 |  | [Spine AI](https://www.getspine.ai) | 企業 | スタートアップ | San Francisco／San Francisco County | b2b, engineering-product-and-design, generative-ai, saas, ai, software | 都市中心（概略） | 確認済み（2026-12-01） | 未照合（—） | 確認済み（2026-12-01） | 2026-12-01 |
 |  | [Splunk](https://www.splunk.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 確認済み（2026-11-28） | 2026-11-28 |
-|  | [SpotAngels](http://www.spotangels.com) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, transportation-services, navigation, services | 都市中心（概略） | 確認済み（2026-11-30） | 未照合（—） | 確認済み（2026-11-26） | 2026-11-30 |
+|  | [SpotAngels](http://www.spotangels.com) | 企業 | スタートアップ | San Francisco／San Francisco County | consumer, transportation-services, navigation, services | 都市中心（概略） | 確認済み（2026-12-07） | 未照合（—） | 確認済み（2026-12-07） | 2026-12-07 |
 |  | [Spotify](https://www.spotifyjobs.com/location/san-francisco/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 要確認（2026-10-01） | 2026-11-28 |
 |  | [Square](https://squareup.com/) | 企業 | グロース | San Francisco／San Francisco County | technology | 番地単位 | 要確認（2026-11-28） | 住所・座標一致（2026-11-28） | 確認済み（2026-11-28） | 2026-11-28 |
 |  | [SRI International](https://www.sri.com/) | 大学・研究機関 | 該当なし | Menlo Park／San Mateo County | research, technology, artificial-intelligence | 番地単位 | 要確認（2026-12-04） | 住所・座標一致（2026-12-04） | 確認済み（2026-12-04） | 2026-12-04 |
