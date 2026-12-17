@@ -34,17 +34,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.jetro.go.jp/jetro/overseas/us_sanfrancisco/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-11-26",
-          "status": "review",
-          "attemptedAt": "2026-12-06"
+          "checkedAt": "2026-12-17",
+          "status": "ok",
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-11-26",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-11-26",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://www.jetro.go.jp/jetro/overseas/us_sanfrancisco/"
         }
@@ -83,17 +83,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": "https://jp-innovation-campus.org/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://jp-innovation-campus.org/"
         }
@@ -373,17 +373,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://usa.honda-ri.com/about-us",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://usa.honda-ri.com/about-us"
         }
@@ -476,7 +476,7 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.hitachi.com/content/hitachi/us/en_us/about.html",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched",
           "coordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/",
           "sourceType": "official-location-page"
@@ -484,11 +484,11 @@
         "websiteCheck": {
           "checkedAt": "2026-11-11",
           "status": "review",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.hitachi.com/content/hitachi/us/en_us/about.html"
         },
@@ -537,7 +537,7 @@
         "websiteCheck": {
           "checkedAt": "2026-10-01",
           "status": "review",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
         "updatedAt": "2026-10-03",
         "presenceCheck": {
@@ -1711,9 +1711,9 @@
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
         "updatedAt": "2026-12-11",
         "presenceCheck": {
@@ -16224,17 +16224,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.jsrmicro.com/contact",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.jsrmicro.com/contact"
         }
@@ -16416,17 +16416,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.hoya.com/company/network/america/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.hoya.com/company/network/america/"
         }
@@ -16800,17 +16800,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.itochu.com/us/en/about/network/index.html",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.itochu.com/us/en/about/network/index.html"
         }
@@ -16852,13 +16852,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://blog.nightly.dedyn.io/daily/2026-08-05-japanese-companies-silicon-valley-2024/"
         }
@@ -17046,11 +17046,11 @@
         "websiteCheck": {
           "checkedAt": "2026-10-01",
           "status": "review",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://blog.nightly.dedyn.io/daily/2026-08-05-japanese-companies-silicon-valley-2024/"
         }
@@ -17764,13 +17764,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": null
         }
@@ -18240,7 +18240,7 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://xcelerator.hondainnovations.com/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched",
           "coordinateSourceUrl": "https://geocoding.geo.census.gov/geocoder/",
           "sourceType": "official-location-page"
@@ -18248,11 +18248,11 @@
         "websiteCheck": {
           "checkedAt": "2026-10-01",
           "status": "review",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://xcelerator.hondainnovations.com/"
         },
@@ -18539,13 +18539,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://www.keyence.com/about-us/network/local.jsp"
         }
@@ -18731,13 +18731,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": null
         }
@@ -18775,17 +18775,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.horiba.com/usa/contact/worldwide-locations/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://www.horiba.com/usa/contact/worldwide-locations/"
         }
@@ -19115,13 +19115,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": null
         }
@@ -19212,13 +19212,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": null
         }
@@ -19260,13 +19260,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": null
         }
@@ -19976,20 +19976,20 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.global.jcb/en/about-us/company/locations/index.html",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.global.jcb/en/about-us/company/locations/index.html"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "nameAliases": [
           "JCB International Credit Card Co., Ltd.",
           "JCB USA",
@@ -20030,20 +20030,20 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.rakunest.com/jtb",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.rakunest.com/jtb"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "nameAliases": [
           "JTB"
         ],
@@ -20082,20 +20082,20 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://irep.inc/contact/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://irep.inc/contact/"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "nameAliases": [
           "Irep",
           "アイレップ"
@@ -20195,20 +20195,20 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://idemitsuamericas.com/notes/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://idemitsuamericas.com/notes/"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06"
+        "updatedAt": "2026-12-17"
       }
     },
     {
@@ -20245,7 +20245,7 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://global.kawasaki.com/en/corp/profile/network/index.html",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "presenceCheck": {
@@ -20255,8 +20255,8 @@
         },
         "websiteCheck": {
           "checkedAt": "2026-12-06",
-          "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "status": "review",
+          "attemptedAt": "2026-12-17"
         },
         "updatedAt": "2026-12-06"
       }
@@ -20981,20 +20981,20 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.fujifilm.com/fdmx/en/about/office",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.fujifilm.com/fdmx/en/about/office"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06"
+        "updatedAt": "2026-12-17"
       }
     },
     {
@@ -21128,17 +21128,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://about.google/company-info/locations/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://about.google/company-info/locations/"
         }
@@ -21422,17 +21422,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.intel.com/content/www/us/en/support/campus-locations.html",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.intel.com/content/www/us/en/support/campus-locations.html"
         }
@@ -21957,17 +21957,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.intuit.com/company/locations/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.intuit.com/company/locations/"
         }
@@ -22492,13 +22492,13 @@
           "precision": "address",
           "coordinateSource": "openstreetmap",
           "sourceUrl": "https://www.marvell.com/company/offices.html",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review"
         },
         "websiteCheck": {
           "checkedAt": "2026-12-06",
-          "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "status": "review",
+          "attemptedAt": "2026-12-17"
         },
         "updatedAt": "2026-12-06",
         "presenceCheck": {
@@ -22540,13 +22540,13 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.juniper.net/us/en/company/contact-us/worldwide-development-offices.html",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-10-27",
           "status": "review",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
         "updatedAt": "2026-10-27",
         "presenceCheck": {
@@ -22638,17 +22638,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.hp.com/us-en/contact-hp/office-locations.html",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.hp.com/us-en/contact-hp/office-locations.html"
         }
@@ -22686,17 +22686,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.gene.com/contact-us",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.gene.com/contact-us"
         }
@@ -22734,17 +22734,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.gilead.com/contact-us",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://www.gilead.com/contact-us"
         }
@@ -22783,18 +22783,18 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.intuitive.com/en-us/about-us/contact/office-locations",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
-          "status": "verified",
+          "checkedAt": "2026-12-17",
+          "status": "review",
           "sourceUrl": "https://www.intuitive.com/en-us/about-us/contact/office-locations"
         }
       }
@@ -26658,13 +26658,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/lively-inc",
           "sourceType": "official-directory"
@@ -27567,13 +27567,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/mashgin",
           "sourceType": "official-directory"
@@ -27643,12 +27643,12 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
-          "status": "verified",
+          "checkedAt": "2026-12-17",
+          "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/mbx",
           "sourceType": "official-directory"
         },
@@ -28991,17 +28991,17 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://mattermost.com/company/about-us/",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://mattermost.com/company/about-us/"
         },
@@ -33350,14 +33350,14 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
-          "status": "verified",
+          "checkedAt": "2026-12-17",
+          "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/long-term-stock-exchange",
           "sourceType": "official-directory"
         },
@@ -34923,11 +34923,11 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/lygos",
           "sourceType": "official-directory"
@@ -36193,13 +36193,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/latent",
           "sourceType": "official-directory"
@@ -36268,13 +36268,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/leadgenius",
           "sourceType": "official-directory"
@@ -36343,13 +36343,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/luminai",
           "sourceType": "official-directory"
@@ -38724,13 +38724,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/legalist",
           "sourceType": "official-directory"
@@ -38800,13 +38800,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/living-carbon",
           "sourceType": "official-directory"
@@ -43010,20 +43010,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://mastra.ai/customers/marsh",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/mastra",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://mastra.ai/customers/marsh"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -45272,13 +45271,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/mach9",
           "sourceType": "official-directory"
@@ -45339,20 +45338,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.mdhub.ai/about",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/mdhub",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://www.mdhub.ai/about"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -48357,13 +48355,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/lemonbox",
           "sourceType": "official-directory"
@@ -48431,11 +48429,11 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/lendtable",
           "sourceType": "official-directory"
@@ -48506,13 +48504,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/litellm",
           "sourceType": "official-directory"
@@ -48582,13 +48580,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/loopfour",
           "sourceType": "official-directory"
@@ -48658,11 +48656,11 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/medicare-vox-fka-fair-square",
           "sourceType": "official-directory"
@@ -53244,13 +53242,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/lapel",
           "sourceType": "official-directory"
@@ -53320,13 +53318,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/lexi",
           "sourceType": "official-directory"
@@ -55352,13 +55350,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/meadow",
           "sourceType": "official-directory"
@@ -55861,13 +55859,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/leaping-ai",
           "sourceType": "official-directory"
@@ -55935,13 +55933,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/mederva",
           "sourceType": "official-directory"
@@ -57808,13 +57806,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/levro",
           "sourceType": "official-directory"
@@ -57881,13 +57879,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/luel",
           "sourceType": "official-directory"
@@ -59916,13 +59914,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/layerup",
           "sourceType": "official-directory"
@@ -59992,13 +59990,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/legion-health",
           "sourceType": "official-directory"
@@ -60069,13 +60067,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/locale",
           "sourceType": "official-directory"
@@ -60146,12 +60144,12 @@
         },
         "websiteCheck": {
           "checkedAt": "2026-12-05",
-          "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "status": "review",
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/lollipuff",
           "sourceType": "official-directory"
@@ -63893,13 +63891,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/letterdrop",
           "sourceType": "official-directory"
@@ -63968,11 +63966,11 @@
         "websiteCheck": {
           "checkedAt": "2026-11-09",
           "status": "review",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/magic-patterns",
           "sourceType": "official-directory"
@@ -64035,17 +64033,17 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.magnetictax.com/contact",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/magnetic",
           "sourceType": "official-directory"
@@ -64114,13 +64112,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/manara",
           "sourceType": "official-directory"
@@ -64425,21 +64423,21 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://global.hitachi-solutions.com/contact-us/",
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "presenceCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://global.hitachi-solutions.com/contact-us/",
           "evidenceScope": "entity-page"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-06",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-06"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-17",
         "correctionSource": {
           "sourceUrl": "https://global.hitachi-solutions.com/contact-us/",
           "checkedAt": "2026-10-09"
@@ -64600,13 +64598,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/malama-health",
           "sourceType": "official-directory"
@@ -68579,13 +68577,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/linewise",
           "sourceType": "official-directory"
@@ -70377,13 +70375,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/marr-labs",
           "sourceType": "official-directory"
@@ -73672,17 +73670,17 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://leadbay.ai/company/11x.ai",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/leadbay",
           "sourceType": "official-directory"
@@ -73752,13 +73750,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/lemonslice",
           "sourceType": "official-directory"
@@ -73825,13 +73823,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-17",
           "status": "ok",
-          "attemptedAt": "2026-12-05"
+          "attemptedAt": "2026-12-17"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-17",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-17",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/manicule",
           "sourceType": "official-directory"
