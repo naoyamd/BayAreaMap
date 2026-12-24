@@ -737,17 +737,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://americas.kioxia.com/en-us/contact.html",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://americas.kioxia.com/en-us/contact.html"
         }
@@ -1253,13 +1253,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -1763,13 +1763,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -11887,17 +11887,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": "https://www.salesforce.com/company/locations/?bc=HL",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": "https://www.salesforce.com/company/locations/?bc=HL"
         }
@@ -11934,17 +11934,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -11981,17 +11981,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-29",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12028,17 +12028,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12075,17 +12075,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12122,17 +12122,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12169,17 +12169,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12216,17 +12216,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://sentry.io/welcome/",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://sentry.io/welcome/"
         }
@@ -12263,13 +12263,13 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.sephora.com/",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-11-01",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
         "updatedAt": "2026-11-01",
         "presenceCheck": {
@@ -12310,17 +12310,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-29",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12357,17 +12357,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12404,17 +12404,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12451,17 +12451,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12498,17 +12498,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-29",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12545,17 +12545,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12592,17 +12592,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12639,17 +12639,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12686,17 +12686,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12733,17 +12733,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-10-01",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12780,17 +12780,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12827,17 +12827,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12874,17 +12874,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12921,17 +12921,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -12968,17 +12968,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-10-01",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13015,17 +13015,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13062,17 +13062,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://stamen.com/contact/",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": "https://stamen.com/contact/"
         }
@@ -13109,17 +13109,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13156,17 +13156,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13203,17 +13203,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/stripe",
           "sourceType": "official-directory"
@@ -13251,17 +13251,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-29",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13298,17 +13298,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-29",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13319,8 +13319,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.4177942,
-          37.773495
+          -122.395780560444,
+          37.784886342111
         ]
       },
       "properties": {
@@ -13336,28 +13336,28 @@
         ],
         "profileSourceUrl": "https://github.com/theShiva/sf-companies",
         "location": {
-          "address": "1543 Mission St, San Francisco, CA 94103",
+          "address": "303 2nd St, Suite S450",
           "city": "San Francisco",
           "region": "CA",
-          "postalCode": null,
+          "postalCode": "94107",
           "countryCode": "US",
           "county": "San Francisco County",
           "precision": "address",
-          "coordinateSource": "legacy",
-          "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "coordinateSource": "census-geocoder",
+          "sourceUrl": "https://www.swiftnav.com/contact-us",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
-          "status": "review",
-          "sourceUrl": null
+          "checkedAt": "2026-12-24",
+          "status": "verified",
+          "sourceUrl": "https://www.swiftnav.com/contact-us"
         }
       }
     },
@@ -13392,17 +13392,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.goswift.ly/contact-us",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": "https://www.goswift.ly/contact-us"
         }
@@ -13439,17 +13439,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-29",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13486,17 +13486,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13533,13 +13533,13 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": "https://www.techsoup.org/about-us/contact-us",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
         "updatedAt": "2026-10-23",
         "presenceCheck": {
@@ -13580,17 +13580,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13631,13 +13631,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13674,17 +13674,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13721,17 +13721,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-10-01",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13768,17 +13768,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13815,17 +13815,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13862,17 +13862,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13909,17 +13909,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -13956,17 +13956,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -14003,17 +14003,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-10-01",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -14050,17 +14050,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -14097,17 +14097,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-29",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -14144,17 +14144,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -14191,17 +14191,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-29",
           "status": "review",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": null
         }
@@ -15984,17 +15984,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.kyoceradocumentsolutions.us/en/about-us/contact-us/kyocera-americas-offices.html",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": "https://www.kyoceradocumentsolutions.us/en/about-us/contact-us/kyocera-americas-offices.html"
         }
@@ -18391,17 +18391,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://cybozu.co.jp/en/company/locations/",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": "https://cybozu.co.jp/en/company/locations/"
         }
@@ -19880,17 +19880,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.khoslaventures.com/contact",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-12-10",
-          "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "status": "review",
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.khoslaventures.com/contact"
         }
@@ -20534,20 +20534,20 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.kikkoman.com/en/corporate/business/soysauce/",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.kikkoman.com/en/corporate/business/soysauce/"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10"
+        "updatedAt": "2026-12-24"
       }
     },
     {
@@ -20835,20 +20835,20 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.rakunest.com/clients",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": "https://www.rakunest.com/clients"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10"
+        "updatedAt": "2026-12-24"
       }
     },
     {
@@ -22248,13 +22248,13 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.lamresearch.com/company/locations/",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-12-10",
-          "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "status": "review",
+          "attemptedAt": "2026-12-24"
         },
         "updatedAt": "2026-12-10",
         "presenceCheck": {
@@ -22297,17 +22297,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.kla.com/company/contact-us",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-12-10",
-          "status": "ok",
-          "attemptedAt": "2026-12-10"
+          "status": "review",
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-10",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": "https://www.kla.com/company/contact-us"
         }
@@ -25842,13 +25842,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/snappr",
           "sourceType": "official-directory"
@@ -33047,20 +33047,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.slash.com/products/corporate-cards",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/slash",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://www.slash.com/products/corporate-cards"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -39485,13 +39484,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/speak",
           "sourceType": "official-directory"
@@ -39860,12 +39859,12 @@
         },
         "websiteCheck": {
           "checkedAt": "2026-12-09",
-          "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "status": "review",
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/snackpass",
           "sourceType": "official-directory"
@@ -40610,11 +40609,11 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/sourceress",
           "sourceType": "official-directory"
@@ -43549,13 +43548,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/spellbrush",
           "sourceType": "official-directory"
@@ -46705,13 +46704,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/snapmagic",
           "sourceType": "official-directory"
@@ -47231,13 +47230,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/socksoho",
           "sourceType": "official-directory"
@@ -51362,13 +51361,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/slope",
           "sourceType": "official-directory"
@@ -58265,13 +58264,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/sixtyfour",
           "sourceType": "official-directory"
@@ -66182,13 +66181,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/skyvern",
           "sourceType": "official-directory"
@@ -66256,13 +66255,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/styleup",
           "sourceType": "official-directory"
@@ -66332,13 +66331,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/supertokens",
           "sourceType": "official-directory"
@@ -66406,12 +66405,12 @@
         },
         "websiteCheck": {
           "checkedAt": "2026-12-09",
-          "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "status": "review",
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/synphony",
           "sourceType": "official-directory"
@@ -66480,13 +66479,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-24",
           "status": "ok",
-          "attemptedAt": "2026-12-09"
+          "attemptedAt": "2026-12-24"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-24",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/syntra",
           "sourceType": "official-directory"
@@ -94523,7 +94522,7 @@
   ],
   "metadata": {
     "schemaVersion": 3,
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24",
     "coordinateSystem": "WGS84 / GeoJSON [longitude, latitude]",
     "manualCorrections": [
       {
