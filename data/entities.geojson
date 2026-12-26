@@ -5293,13 +5293,13 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://duncanchannon.com/contact/",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-30",
           "status": "review",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
         "updatedAt": "2026-09-21",
         "presenceCheck": {
@@ -5340,17 +5340,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-30",
           "status": "review",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5387,17 +5387,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5434,17 +5434,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5487,11 +5487,11 @@
         "websiteCheck": {
           "checkedAt": "2026-10-10",
           "status": "review",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5528,17 +5528,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5575,17 +5575,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5622,17 +5622,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5669,17 +5669,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5716,13 +5716,13 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": "https://www.eventbrite.com/help/en-us/contact-us/",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
         "updatedAt": "2026-10-29",
         "presenceCheck": {
@@ -5763,17 +5763,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5810,17 +5810,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.extole.com/contact-us/",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.extole.com/contact-us/"
         }
@@ -5857,17 +5857,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -5904,17 +5904,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.flexport.com/company/contact/",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/flexport",
           "sourceType": "official-directory"
@@ -5952,17 +5952,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -6003,13 +6003,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -6046,17 +6046,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-30",
           "status": "review",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -6093,17 +6093,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -6140,17 +6140,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -6187,17 +6187,17 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://fundersclub.com/learn/",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://fundersclub.com/learn/"
         }
@@ -6234,17 +6234,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-09-30",
           "status": "review",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -6281,17 +6281,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -6328,17 +6328,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -6375,17 +6375,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -6428,11 +6428,11 @@
         "websiteCheck": {
           "checkedAt": "2026-09-30",
           "status": "review",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": null
         }
@@ -30423,13 +30423,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/eden-2",
           "sourceType": "official-directory"
@@ -35810,13 +35810,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/domu-technology-inc",
           "sourceType": "official-directory"
@@ -38347,13 +38347,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/dynamo-ai",
           "sourceType": "official-directory"
@@ -42253,13 +42253,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/dreamworld",
           "sourceType": "official-directory"
@@ -46311,13 +46311,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/dreamcraft-entertainment-inc",
           "sourceType": "official-directory"
@@ -47445,13 +47445,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-14",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/dr-treat",
           "sourceType": "official-directory"
@@ -55186,13 +55186,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/ditto",
           "sourceType": "official-directory"
@@ -56893,13 +56893,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/dover",
           "sourceType": "official-directory"
@@ -56969,13 +56969,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/duranium",
           "sourceType": "official-directory"
@@ -57044,13 +57044,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/earth-ai",
           "sourceType": "official-directory"
@@ -57119,13 +57119,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/efference",
           "sourceType": "official-directory"
@@ -59378,11 +59378,11 @@
         "websiteCheck": {
           "checkedAt": "2026-11-22",
           "status": "review",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/double-robotics",
           "sourceType": "official-directory"
@@ -62528,20 +62528,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://usedots.com/",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/dots-2",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://usedots.com/"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -62607,13 +62606,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-14",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/ebrandvalue",
           "sourceType": "official-directory"
@@ -68095,22 +68094,21 @@
           "county": "San Francisco County",
           "precision": "address",
           "coordinateSource": "census-geocoder",
-          "sourceUrl": "https://www.drafted.ai/about?auth=signin",
+          "sourceUrl": "https://www.drafted.ai/about",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-14"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
-          "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/drafted",
-          "sourceType": "official-directory"
+          "checkedAt": "2026-12-26",
+          "status": "review",
+          "sourceUrl": "https://www.drafted.ai/about"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -87041,13 +87039,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/firecrawl",
           "sourceType": "official-directory"
@@ -87119,13 +87117,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/knowtex",
           "sourceType": "official-directory"
@@ -87196,13 +87194,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/sauna",
           "sourceType": "official-directory"
@@ -87344,13 +87342,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/intelligence",
           "sourceType": "official-directory"
@@ -87416,13 +87414,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/chasi",
           "sourceType": "official-directory"
@@ -87560,13 +87558,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/ascenix",
           "sourceType": "official-directory"
@@ -87632,13 +87630,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/prana-health",
           "sourceType": "official-directory"
@@ -87780,13 +87778,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/autosana",
           "sourceType": "official-directory"
@@ -87857,13 +87855,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/onetext",
           "sourceType": "official-directory"
@@ -87932,13 +87930,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/openmart",
           "sourceType": "official-directory"
@@ -88008,13 +88006,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/osmosis",
           "sourceType": "official-directory"
@@ -88085,13 +88083,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/pacific",
           "sourceType": "official-directory"
@@ -88161,13 +88159,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/parcelbio",
           "sourceType": "official-directory"
@@ -88234,13 +88232,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/pax-historia",
           "sourceType": "official-directory"
@@ -88306,13 +88304,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/pax-markets",
           "sourceType": "official-directory"
@@ -88383,13 +88381,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/planbase",
           "sourceType": "official-directory"
@@ -88460,13 +88458,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/poka-labs",
           "sourceType": "official-directory"
@@ -88532,13 +88530,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/polymath",
           "sourceType": "official-directory"
@@ -88604,13 +88602,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/powder",
           "sourceType": "official-directory"
@@ -88680,13 +88678,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/probo",
           "sourceType": "official-directory"
@@ -88758,11 +88756,11 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/query-vary",
           "sourceType": "official-directory"
@@ -88830,13 +88828,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/quilt-data",
           "sourceType": "official-directory"
@@ -88906,13 +88904,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/rinse",
           "sourceType": "official-directory"
@@ -88983,13 +88981,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/sciloop",
           "sourceType": "official-directory"
@@ -89058,13 +89056,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/serve-ai",
           "sourceType": "official-directory"
@@ -89131,13 +89129,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/sf-tensor",
           "sourceType": "official-directory"
@@ -89203,13 +89201,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/solidroad",
           "sourceType": "official-directory"
@@ -89270,20 +89268,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://getsolum.com/",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/solum-health",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://getsolum.com/"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -89352,13 +89349,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/sorce",
           "sourceType": "official-directory"
@@ -90349,13 +90346,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/10-by-10",
           "sourceType": "official-directory"
@@ -90416,20 +90413,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.10xdental.com/case-studies/family-dental-station",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/10x-dental",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://www.10xdental.com/case-studies/family-dental-station"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -90498,11 +90494,11 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/10x-science",
           "sourceType": "official-directory"
@@ -90563,20 +90559,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://abelpolice.com/",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
-          "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/abel-police",
-          "sourceType": "official-directory"
+          "checkedAt": "2026-12-26",
+          "status": "review",
+          "sourceUrl": "https://abelpolice.com/"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -90642,13 +90637,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/aden",
           "sourceType": "official-directory"
@@ -90720,13 +90715,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-26",
           "status": "ok",
-          "attemptedAt": "2026-12-15"
+          "attemptedAt": "2026-12-26"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-26",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-26",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/adentris",
           "sourceType": "official-directory"
