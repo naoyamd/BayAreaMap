@@ -16132,13 +16132,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "review",
           "sourceUrl": "https://blog.nightly.dedyn.io/daily/2026-08-05-japanese-companies-silicon-valley-2024/"
         }
@@ -16272,13 +16272,13 @@
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.tokamerica.com/international-locations/",
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-12-16",
-          "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "status": "review",
+          "attemptedAt": "2026-12-27"
         },
         "updatedAt": "2026-12-16",
         "presenceCheck": {
@@ -17428,13 +17428,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "review",
           "sourceUrl": null
         }
@@ -18635,13 +18635,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "review",
           "sourceUrl": null
         }
@@ -19164,13 +19164,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "review",
           "sourceUrl": "https://www.toraytac.com/contact/locations"
         }
@@ -23818,13 +23818,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/fivetran",
           "sourceType": "official-directory"
@@ -24045,11 +24045,11 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/faire",
           "sourceType": "official-directory"
@@ -25017,13 +25017,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/front",
           "sourceType": "official-directory"
@@ -26432,13 +26432,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/fieldguide",
           "sourceType": "official-directory"
@@ -26806,17 +26806,17 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://focal.systems/contact/",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/focal-systems",
           "sourceType": "official-directory"
@@ -27483,17 +27483,17 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://gigs.com/contact",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/gigs",
           "sourceType": "official-directory"
@@ -28915,13 +28915,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/freshpaint",
           "sourceType": "official-directory"
@@ -31024,13 +31024,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/fathom",
           "sourceType": "official-directory"
@@ -31478,13 +31478,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/fondo",
           "sourceType": "official-directory"
@@ -32077,20 +32077,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://exa.ai/",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/exa",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://exa.ai/"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -32526,20 +32525,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.tryfinch.com/company/reference",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/finch",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://www.tryfinch.com/company/reference"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -33641,13 +33639,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/forage-2",
           "sourceType": "official-directory"
@@ -34841,13 +34839,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/flutterflow",
           "sourceType": "official-directory"
@@ -37297,13 +37295,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/ello",
           "sourceType": "official-directory"
@@ -38421,13 +38419,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/expo",
           "sourceType": "official-directory"
@@ -40000,13 +39998,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/furtherai",
           "sourceType": "official-directory"
@@ -40222,13 +40220,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/flai",
           "sourceType": "official-directory"
@@ -41428,13 +41426,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/eze",
           "sourceType": "official-directory"
@@ -41653,13 +41651,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/flagright",
           "sourceType": "official-directory"
@@ -42331,13 +42329,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/extern",
           "sourceType": "official-directory"
@@ -42406,13 +42404,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/getasap",
           "sourceType": "official-directory"
@@ -42481,13 +42479,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/giga",
           "sourceType": "official-directory"
@@ -44964,13 +44962,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/elemeno-health",
           "sourceType": "official-directory"
@@ -45035,13 +45033,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/ember",
           "sourceType": "official-directory"
@@ -46385,13 +46383,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/embeddables",
           "sourceType": "official-directory"
@@ -46461,13 +46459,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/evolve-makers-of-podcast-app-and-rest",
           "sourceType": "official-directory"
@@ -48192,13 +48190,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/fleetworks",
           "sourceType": "official-directory"
@@ -49917,13 +49915,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/electric-air-2",
           "sourceType": "official-directory"
@@ -49991,13 +49989,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/eventual",
           "sourceType": "official-directory"
@@ -51046,13 +51044,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/ferveret-inc",
           "sourceType": "official-directory"
@@ -52556,13 +52554,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/entangl",
           "sourceType": "official-directory"
@@ -52630,13 +52628,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/general-proximity",
           "sourceType": "official-directory"
@@ -52704,13 +52702,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/genomelink",
           "sourceType": "official-directory"
@@ -55259,13 +55257,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/fidocure",
           "sourceType": "official-directory"
@@ -57191,13 +57189,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/every",
           "sourceType": "official-directory"
@@ -57266,13 +57264,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/farcast",
           "sourceType": "official-directory"
@@ -57339,13 +57337,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/fuse-ai",
           "sourceType": "official-directory"
@@ -59450,13 +59448,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/etleap",
           "sourceType": "official-directory"
@@ -62683,13 +62681,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/energent-ai",
           "sourceType": "official-directory"
@@ -62758,13 +62756,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/event-horizon-labs",
           "sourceType": "official-directory"
@@ -62834,13 +62832,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/expent-inc",
           "sourceType": "official-directory"
@@ -62911,13 +62909,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/flockjay",
           "sourceType": "official-directory"
@@ -62984,13 +62982,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/formal",
           "sourceType": "official-directory"
@@ -63057,13 +63055,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/fractional",
           "sourceType": "official-directory"
@@ -68174,13 +68172,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/ego",
           "sourceType": "official-directory"
@@ -68253,11 +68251,11 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/emobi",
           "sourceType": "official-directory"
@@ -76112,13 +76110,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/characterquilt",
           "sourceType": "official-directory"
@@ -76190,13 +76188,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/autopallet-robotics",
           "sourceType": "official-directory"
@@ -76263,13 +76261,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/airweave",
           "sourceType": "official-directory"
@@ -76332,17 +76330,17 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://apolink.space/contact",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://apolink.space/contact"
         },
@@ -76407,13 +76405,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/artos",
           "sourceType": "official-directory"
@@ -76479,13 +76477,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/avoice",
           "sourceType": "official-directory"
@@ -76518,8 +76516,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.432212147414,
-          37.764728684114
+          -122.38881729937,
+          37.761890039221
         ]
       },
       "properties": {
@@ -76541,30 +76539,29 @@
         ],
         "profileSourceUrl": "https://www.ycombinator.com/companies/baymachines",
         "location": {
-          "address": "2261 Market Street, STE 68644",
+          "address": "2192 3rd St",
           "city": "San Francisco",
           "region": "CA",
-          "postalCode": "94114",
+          "postalCode": "94107",
           "countryCode": "US",
           "county": "San Francisco County",
           "precision": "address",
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://baymachines.com/about/",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
-          "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/baymachines",
-          "sourceType": "official-directory"
+          "checkedAt": "2026-12-27",
+          "status": "review",
+          "sourceUrl": "https://baymachines.com/about/"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -76631,13 +76628,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/biblo",
           "sourceType": "official-directory"
@@ -76706,13 +76703,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/blue",
           "sourceType": "official-directory"
@@ -76783,13 +76780,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/bobidi",
           "sourceType": "official-directory"
@@ -76856,13 +76853,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/callab-ai",
           "sourceType": "official-directory"
@@ -76929,13 +76926,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/callbook-ai",
           "sourceType": "official-directory"
@@ -77006,13 +77003,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/cascade-space",
           "sourceType": "official-directory"
@@ -77079,13 +77076,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/catchback-cards",
           "sourceType": "official-directory"
@@ -77152,13 +77149,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/catena-biosciences",
           "sourceType": "official-directory"
@@ -77228,13 +77225,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/chima",
           "sourceType": "official-directory"
@@ -77300,13 +77297,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/clearspace",
           "sourceType": "official-directory"
@@ -77377,13 +77374,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/confident-ai",
           "sourceType": "official-directory"
@@ -77454,12 +77451,12 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
-          "status": "verified",
+          "checkedAt": "2026-12-27",
+          "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/daedalus",
           "sourceType": "official-directory"
         },
@@ -77527,13 +77524,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/deepsim-inc",
           "sourceType": "official-directory"
@@ -77601,13 +77598,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/devcolor",
           "sourceType": "official-directory"
@@ -77677,13 +77674,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/dex",
           "sourceType": "official-directory"
@@ -77754,13 +77751,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-16",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/diana",
           "sourceType": "official-directory"
@@ -77830,13 +77827,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-27",
           "status": "ok",
-          "attemptedAt": "2026-12-16"
+          "attemptedAt": "2026-12-27"
         },
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-27",
         "presenceCheck": {
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "status": "verified",
           "sourceUrl": "https://www.ycombinator.com/companies/earendil-robotics",
           "sourceType": "official-directory"
@@ -94489,7 +94486,7 @@
   ],
   "metadata": {
     "schemaVersion": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "coordinateSystem": "WGS84 / GeoJSON [longitude, latitude]",
     "manualCorrections": [
       {
