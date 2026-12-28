@@ -6706,17 +6706,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -6757,13 +6757,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -6800,17 +6800,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -6847,17 +6847,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -6894,17 +6894,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -6941,17 +6941,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -6988,17 +6988,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -7035,17 +7035,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-12-18",
-          "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "status": "review",
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -7082,17 +7082,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
           "checkedAt": "2026-12-18",
-          "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "status": "review",
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -7129,17 +7129,17 @@
           "precision": "address",
           "coordinateSource": "legacy",
           "sourceUrl": null,
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-18"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": null
         }
@@ -75851,13 +75851,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-17",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/ooak-data",
           "sourceType": "official-directory"
@@ -75925,9 +75925,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -76001,9 +76001,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -76077,13 +76077,13 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-17",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "review",
           "sourceUrl": "https://www.ycombinator.com/companies/verdun",
           "sourceType": "official-directory"
@@ -78764,20 +78764,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://miracleml.com/company?4bf108e0_page=1",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
           "checkedAt": "2026-12-28",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/miracle",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://miracleml.com/company?4bf108e0_page=1"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -78845,7 +78844,7 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -78912,20 +78911,19 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://www.nautilus.co/",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
           "checkedAt": "2026-12-28",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/nautilus",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://www.nautilus.co/"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -78992,9 +78990,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -79067,7 +79065,7 @@
         "websiteCheck": {
           "checkedAt": null,
           "status": "unchecked",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -79140,9 +79138,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -79213,9 +79211,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -79288,9 +79286,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -79363,9 +79361,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -79437,9 +79435,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -79508,17 +79506,17 @@
           "coordinateSource": "census-geocoder",
           "sourceUrl": "https://ramain.ai/contact/",
           "sourceType": "official-directory",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "ok",
-          "attemptedAt": "2026-12-17"
+          "attemptedAt": "2026-12-28"
         },
-        "updatedAt": "2026-12-17",
+        "updatedAt": "2026-12-28",
         "presenceCheck": {
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-28",
           "status": "verified",
           "sourceUrl": "https://ramain.ai/contact/"
         },
@@ -94575,8 +94573,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -94647,8 +94646,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -94722,8 +94722,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -94760,8 +94761,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.4194,
-          37.7749
+          -122.432212147414,
+          37.764728684114
         ]
       },
       "properties": {
@@ -94782,29 +94783,29 @@
         ],
         "profileSourceUrl": "https://www.ycombinator.com/companies/metorial",
         "location": {
-          "address": null,
+          "address": "2261 Market Street STE 85961",
           "city": "San Francisco",
           "region": "CA",
-          "postalCode": null,
+          "postalCode": "94114",
           "countryCode": "US",
           "county": "San Francisco County",
-          "precision": "city",
-          "coordinateSource": "city-centroid",
-          "sourceUrl": "https://www.ycombinator.com/companies/metorial",
+          "precision": "address",
+          "coordinateSource": "census-geocoder",
+          "sourceUrl": "https://metorial.com/integrations/github",
           "sourceType": "official-directory",
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
           "checkedAt": "2026-12-28",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/metorial",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://metorial.com/integrations/github"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -94871,8 +94872,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -94909,8 +94911,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.4194,
-          37.7749
+          -122.160696521052,
+          37.445403297332
         ]
       },
       "properties": {
@@ -94932,29 +94934,29 @@
         ],
         "profileSourceUrl": "https://www.ycombinator.com/companies/billow",
         "location": {
-          "address": null,
-          "city": "San Francisco",
+          "address": "555 Bryant St #860",
+          "city": "Palo Alto",
           "region": "CA",
-          "postalCode": null,
+          "postalCode": "94301",
           "countryCode": "US",
-          "county": "San Francisco County",
-          "precision": "city",
-          "coordinateSource": "city-centroid",
-          "sourceUrl": "https://www.ycombinator.com/companies/billow",
+          "county": "Santa Clara County",
+          "precision": "address",
+          "coordinateSource": "census-geocoder",
+          "sourceUrl": "https://thebillow.ai/case-studies/day-4-close",
           "sourceType": "official-directory",
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
           "checkedAt": "2026-12-28",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/billow",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://thebillow.ai/case-studies/day-4-close"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -95023,8 +95025,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95095,8 +95098,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95171,7 +95175,8 @@
         },
         "websiteCheck": {
           "checkedAt": null,
-          "status": "unchecked"
+          "status": "unchecked",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95244,7 +95249,8 @@
         },
         "websiteCheck": {
           "checkedAt": null,
-          "status": "unchecked"
+          "status": "unchecked",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95318,8 +95324,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95389,8 +95396,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95463,8 +95471,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95535,8 +95544,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95609,8 +95619,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95681,8 +95692,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95756,8 +95768,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95831,8 +95844,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95905,8 +95919,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -95980,8 +95995,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96051,8 +96067,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96121,8 +96138,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96196,8 +96214,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96270,8 +96289,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96344,8 +96364,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96418,8 +96439,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96494,8 +96516,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96566,8 +96589,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96636,8 +96660,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96708,7 +96733,8 @@
         },
         "websiteCheck": {
           "checkedAt": null,
-          "status": "unchecked"
+          "status": "unchecked",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96778,8 +96804,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96854,8 +96881,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96929,8 +96957,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -96967,8 +96996,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.4194,
-          37.7749
+          -122.412935016912,
+          37.774892822611
         ]
       },
       "properties": {
@@ -96990,29 +97019,29 @@
         ],
         "profileSourceUrl": "https://www.ycombinator.com/companies/lemonlime",
         "location": {
-          "address": null,
+          "address": "209 9th Street, Suite 300",
           "city": "San Francisco",
           "region": "CA",
-          "postalCode": null,
+          "postalCode": "94103",
           "countryCode": "US",
           "county": "San Francisco County",
-          "precision": "city",
-          "coordinateSource": "city-centroid",
-          "sourceUrl": "https://www.ycombinator.com/companies/lemonlime",
+          "precision": "address",
+          "coordinateSource": "census-geocoder",
+          "sourceUrl": "https://lemonlime.com/about",
           "sourceType": "official-directory",
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "matched"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
           "checkedAt": "2026-12-28",
           "status": "verified",
-          "sourceUrl": "https://www.ycombinator.com/companies/lemonlime",
-          "sourceType": "official-directory"
+          "sourceUrl": "https://lemonlime.com/about"
         },
         "source": {
           "provider": "Y Combinator official company profile",
@@ -97075,8 +97104,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97150,8 +97180,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97225,8 +97256,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97301,8 +97333,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97376,8 +97409,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97450,7 +97484,8 @@
         },
         "websiteCheck": {
           "checkedAt": null,
-          "status": "unchecked"
+          "status": "unchecked",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97523,8 +97558,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97598,8 +97634,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97671,8 +97708,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97743,8 +97781,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97817,8 +97856,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97889,8 +97929,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -97963,8 +98004,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -98036,8 +98078,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -98109,8 +98152,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
@@ -98183,8 +98227,9 @@
           "status": "unchecked"
         },
         "websiteCheck": {
-          "checkedAt": null,
-          "status": "unchecked"
+          "checkedAt": "2026-12-28",
+          "status": "ok",
+          "attemptedAt": "2026-12-28"
         },
         "updatedAt": "2026-12-28",
         "presenceCheck": {
